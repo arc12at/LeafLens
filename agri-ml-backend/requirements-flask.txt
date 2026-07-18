@@ -1,0 +1,12 @@
+Flask==3.1.0
+Flask-Cors==5.0.0
+Flask-SocketIO==5.4.1
+python-socketio==5.11.4
+pyserial==3.5
+pymongo==4.10.1
+python-dotenv==1.0.1
+Pillow==11.0.0
+eventlet==0.38.2
+numpy==1.26.4
+torch
+torchvision
